@@ -1,0 +1,28 @@
+# Node modules
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Env files
+.env
+.env.*
+
+# Uploads
+server/uploads/
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Optional
+coverage/
